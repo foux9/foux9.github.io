@@ -478,7 +478,7 @@ A big collection of OSINT tools and links to help you dig deep. Use them wisely,
 - [urlscan.io](https://urlscan.io/)
 - [urlex.org](https://urlex.org/)
 - [usermanual.wiki](https://usermanual.wiki/)
-- [usersearch.org](https://usersearch.org/index.php)
+- [UserSearch.com](https://usersearch.com/)
 - [earthexplorer.usgs.gov](https://earthexplorer.usgs.gov/)
 - [gotoes.org](https://gotoes.org/strava/Add_Timestamps_To_GPX.php)
 - [valence.community](https://valence.community/)
